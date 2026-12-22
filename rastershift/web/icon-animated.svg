@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Raster Shifter"><title>Raster Shifter</title><desc>The corner marks hold the starting position as all four pixels move northeast together. The grid keeps its size, orientation and spacing.</desc>
+<style>@media (prefers-reduced-motion:no-preference){
+.m7a0{animation:m7a0 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m7a0{0%,23%{transform:translate(-18.5px,18.5px)}63%{transform:none}100%{transform:none}}
+.m7a1{animation:m7a1 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:42px 22px;}@keyframes m7a1{0%,10%{opacity:0;transform:scale(1.13)}18%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+.m7a2{animation:m7a2 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m7a2{0%,45%{opacity:1}59%{opacity:0}100%{opacity:0}}
+.m7a3{animation:m7a3 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:10.5px 53.5px;}@keyframes m7a3{0%,35%{transform:scale(.1)}60%{transform:none}100%{transform:none}}
+.m7a4{animation:m7a4 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m7a4{0%,48%{opacity:1}66%{opacity:0}100%{opacity:0}}
+.m7a5{animation:m7a5 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:23px 41px;}@keyframes m7a5{0%,24%{opacity:0;transform:scale(1.02)}42%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+.m7a6{animation:m7a6 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:10.5px 53.5px;}@keyframes m7a6{0%,35%{opacity:0;transform:scale(1)}45%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+.m7a7{animation:m7a7 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m7a7{0%,3%{opacity:0;transform:scale(.94)}9%{opacity:1;transform:none}84%{opacity:1;transform:none}90%,100%{opacity:0;transform:scale(.96)}}
+.m7a8{animation:m7a8 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m7a8{0%,2%,100%{opacity:1;transform:none}8%,84%{opacity:0;transform:scale(.96)}90%{opacity:1;transform:none}}
+}</style>
+<g class="m7a7" opacity="0"><g class="m7a2"><g class="m7a1"><path d="M27 4H24V7 M56 4H60V8 M60 36V40H56 M28 40H24V36" fill="none" stroke="#8194a7" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" /><path d="M37 22H47M42 17V27" fill="none" stroke="#8194a7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" /></g></g><g class="m7a4"><g opacity=".20" transform="translate(-18.5 18.5)"><g fill="#fa1228">
+    <rect x="24" y="4" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="43.5" y="4" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="24" y="23.5" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="43.5" y="23.5" width="16.5" height="16.5" rx="3.8"/>
+  </g></g></g><g class="m7a5"><g fill="none" stroke="#b6c0cb" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.5 34 V26.5 Q5.5 23.5 8.5 23.5 H16"/>
+    <path d="M5.5 49 V55.5 Q5.5 58.5 8.5 58.5 H16"/>
+    <path d="M31 58.5 H37.5 Q40.5 58.5 40.5 55.5 V49"/>
+  </g></g><g class="m7a6"><g class="m7a3"><path d="M10.5 53.5 L20.8 43.2" fill="none" stroke="#fa1228" stroke-width="4.8" stroke-linecap="round"/><path d="M12.5 42.6 L21.6 42.4 L21.4 51.5" fill="none" stroke="#fa1228" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/></g></g><g class="m7a0"><g fill="#fa1228">
+    <rect x="24" y="4" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="43.5" y="4" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="24" y="23.5" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="43.5" y="23.5" width="16.5" height="16.5" rx="3.8"/>
+  </g></g></g>
+<g class="m7a8"><g fill="none" stroke="#b6c0cb" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.5 34 V26.5 Q5.5 23.5 8.5 23.5 H16"/>
+    <path d="M5.5 49 V55.5 Q5.5 58.5 8.5 58.5 H16"/>
+    <path d="M31 58.5 H37.5 Q40.5 58.5 40.5 55.5 V49"/>
+  </g>
+  <g fill="#fa1228">
+    <rect x="24" y="4" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="43.5" y="4" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="24" y="23.5" width="16.5" height="16.5" rx="3.8"/>
+    <rect x="43.5" y="23.5" width="16.5" height="16.5" rx="3.8"/>
+  </g>
+  <path d="M10.5 53.5 L20.8 43.2" fill="none" stroke="#fa1228" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M12.5 42.6 L21.6 42.4 L21.4 51.5" fill="none" stroke="#fa1228" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
