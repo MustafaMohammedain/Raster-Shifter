@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="qgis_plugin/raster_shifter/icon.svg" alt="Raster Shifter" width="84" height="84">
+  <img src="rastershift/web/icon-animated.svg" alt="Raster Shifter" width="84" height="84">
 </p>
 
 <h1 align="center">Raster Shifter</h1>
